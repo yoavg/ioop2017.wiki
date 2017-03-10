@@ -633,3 +633,4 @@ java -jar ass6game.jar
 ```
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
+-->
