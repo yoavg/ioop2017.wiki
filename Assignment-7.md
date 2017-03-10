@@ -1,4 +1,4 @@
-**Deadline: June 23, 2016**
+<!-- **Deadline: June 23, 2016**
 
 # Code Reuse - Space Invaders
 

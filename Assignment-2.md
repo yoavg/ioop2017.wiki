@@ -1,4 +1,4 @@
-Due Data: 27/3/2016, 23:59.
+<!-- Due Data: 27/3/2016, 23:59.
 
 ## Objects, Geometry, Abstract Art and Bouncing Balls
 

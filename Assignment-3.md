@@ -1,4 +1,4 @@
-Due Date: 23:59, April 10, 2016.
+<!-- Due Date: 23:59, April 10, 2016.
 
 # Collision Detection, Paddle and Blocks
 

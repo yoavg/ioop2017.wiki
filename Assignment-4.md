@@ -1,4 +1,4 @@
-Due date: 8 May, 2016.
+<!-- Due date: 8 May, 2016.
 
 ## Mathematical Expressions, Automatic Differentiation and Algebraic Simplification
 

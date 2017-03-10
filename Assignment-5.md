@@ -1,4 +1,4 @@
-Due date: 29/5, 2016. 23:59.
+<!-- Due date: 29/5, 2016. 23:59.
 
 # Block Removal, Lives, Scores and Multiple Levels
 
