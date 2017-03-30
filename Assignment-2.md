@@ -1,4 +1,4 @@
-<!-- Due Data: 27/3/2016, 23:59.
+Due Data: 13/4/2017, 23:59.
 
 ## Objects, Geometry, Abstract Art and Bouncing Balls
 
@@ -383,4 +383,3 @@ Your final submission should include (at least) the following classes, with at l
 Your makefile should include the targets `compile` to compile everything, as well as `run2`, `run3.2`, `run3.3`, `run3.4` as described above.
 
 You do not need to include the file biuoop.jar, and can assume it is available in the same directory as the makefile.
--->
