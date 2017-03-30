@@ -15,6 +15,45 @@ we will deal with block removal in future assignments.
 
 A new Object-oriented construct we will use are Interfaces.
 
+## Interfaces
+
+You will start this assignment **before** we learned about interfaces in the lectures and in the tirgul sessions.
+This is OK, and according to plan. You will start using them here, get used to the syntax, and be less surprised when we encounter them in class later. We will cover interfaces mid-way to the assignment, and discuss the "why" part of using interface.
+
+Very briefly, an interface is a contract between a class and a user. 
+
+When we say: "The interface Y has methods A,B,C" it means that the name Y defines a list of methods and their signatures (parameter types and return types).
+
+When we say: "class X implements interface Y" it means that the class must have the methods defined by interface Y (in our case, the methods A,B,C).
+
+For example:
+```java
+public interface Y {
+   void A();
+   int B(int i1, int i2);
+   void C(int i3);
+}
+
+public class X implements Y {
+    // members
+    // constructor
+    public X() {
+        // ....
+    }
+    // methods 
+    // ...
+    void A() {
+        // ...
+    }
+    int B(int i1, int i2) {
+        // ...
+    }
+    void C(int i3) {
+        // ...
+    }
+}
+```
+
 ## biuoop
 
 We remind you that the `biuoop` package and documentation are available [here](http://u.cs.biu.ac.il/~89-111/biuoop/)
