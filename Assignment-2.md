@@ -295,7 +295,7 @@ public void moveOneStep() {
 Now change the animation loop from above to:
 ```java
       GUI gui = new GUI("title",200,200);
-      Sleeper sleeper = new Slepper();
+      Sleeper sleeper = new Sleeper();
       Ball ball = new Ball(0, 0, 30, java.awt.Color.BLACK);
       ball.setVelocity(2, 2);
       while (true) {
