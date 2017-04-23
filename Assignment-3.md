@@ -17,14 +17,14 @@ A new Object-oriented construct we will use are Interfaces.
 
 ## Interfaces
 
-You will start this assignment **before** we learned about interfaces in the lectures and in the tirgul sessions.
-This is OK, and according to plan. You will start using them here, get used to the syntax, and be less surprised when we encounter them in class later. We will cover interfaces mid-way to the assignment, and discuss the "why" part of using interface.
+Some of you may start this assignment **before** we learned about interfaces in the lectures and in the tirgul sessions.
+This is OK, and according to plan. You will start using them here, get used to the syntax, and be less surprised when we encounter them in class later. We will cover interfaces in the week of the assignment, and discuss the "why" part of using interface.
 
 Very briefly, an interface is a contract between a class and a user. 
 
 When we say: "The interface Y has methods A,B,C" it means that the name Y defines a list of methods and their signatures (parameter types and return types).
 
-When we say: "class X implements interface Y" it means that the class must have the methods defined by interface Y (in our case, the methods A,B,C).
+When we say: "class X implements interface Y" it means that the class must have the methods defined by interface Y (in our case, the methods A,B,C). The class must also declare that it is implementing the interface.
 
 For example:
 ```java
@@ -51,6 +51,7 @@ public class X implements Y {
     void C(int i3) {
         // ...
     }
+    // it is OK to have additional methods not specified in the interface.
 }
 ```
 
