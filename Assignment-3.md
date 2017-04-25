@@ -1,4 +1,4 @@
-<!-- Due Date: 23:59, April 10, 2016.
+Due Date: 23:59, May 9, 2017.
 
 # Collision Detection, Paddle and Blocks
 
@@ -17,8 +17,8 @@ A new Object-oriented construct we will use are Interfaces.
 
 ## Interfaces
 
-Some of you may start this assignment **before** we learned about interfaces in the lectures and in the tirgul sessions.
-This is OK, and according to plan. You will start using them here, get used to the syntax, and be less surprised when we encounter them in class later. We will cover interfaces in the week of the assignment, and discuss the "why" part of using interface.
+Some of you may start this assignment **before** learning about interfaces in the lectures and in the tirgul sessions.
+This is OK. You will start using them here, get used to the syntax, and be less surprised when we encounter them in class later. We will cover interfaces in the week of the assignment, and discuss the "why" part of using interface.
 
 Very briefly, an interface is a contract between a class and a user. 
 
@@ -54,6 +54,8 @@ public class X implements Y {
     // it is OK to have additional methods not specified in the interface.
 }
 ```
+
+So, when we say "class X should implement interface Y", you can think of it as saying: "here is list of methods that class X must have". 
 
 ## biuoop
 
@@ -437,4 +439,3 @@ Your `compile` target should compile all the classes.
 Your single `run` target should run the main in the `Ass3Game` class.
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
--->
