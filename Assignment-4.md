@@ -326,7 +326,7 @@ goal.
 
 Your code should include at least the following classes, interfaces and abstract classes:
 `Num`, `Var`, `Sin`, `Cos`, `Neg`, `Plus`, `Minus`, `Mult`, `Div`, `Pow`, `Log`.
-`Expression`, `BinaryExpression`, `UnaryExpression`.
+`Expression`, `BaseExpression`, `BinaryExpression`, `UnaryExpression`.
 
 You should also include a class called `ExpressionsTest` including a `main` method that
 will:
