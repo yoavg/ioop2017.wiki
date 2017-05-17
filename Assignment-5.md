@@ -1,5 +1,4 @@
-<!--
-Due date: ??/??, 2017. 23:59.
+Due date: June 4th, 2017. 23:59.
 
 # Block Removal, Lives, Scores and Multiple Levels
 
@@ -739,4 +738,3 @@ make compile
 make jar
 java -jar ass5game.jar
 ```
--->
