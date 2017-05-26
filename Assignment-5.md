@@ -426,7 +426,7 @@ public class Game implements Animation {
    private AnimationRunner runner;
    private boolean running;
    // ...
-   public boolean shouldStop() { !this.running; }
+   public boolean shouldStop() { return !this.running; }
    public void doOneFrame(DrawSurface d) {
       // the logic from the previous playOneTurn method goes here.
       // the `return` or `break` statements should be replaced with
