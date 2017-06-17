@@ -66,9 +66,18 @@ java -jar space-invaders.jar
   * There is a 10 pixel gap between the rows and the columns.
   * You can use [this image](ass7/enemy.png) for the aliens or create one yourself.
   
+## Code Description
+You will need to submit a `pdf` file called README.pdf describing your solution.
+In particular, it should include:
+
+- The list of interfaces and classes in your code, and for each one a description of its purpose and responsibilities.
+- A brief description of how you implemented the following: (a) the Aliens formation; (b) the shields; (c) shots by aliens; (d) shots by player.
+ 
 ## What to submit:
 
 You need to submit a file called `ass7.zip` containing everything needed to compile and run your game (source code, resources).
+
+The file should also contain the `README.pdf` file, in the main folder.
 
 Your `compile` target should compile all the classes.
 
