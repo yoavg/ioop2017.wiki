@@ -1,4 +1,4 @@
-<!-- **Deadline: June 23, 2016**
+**Deadline: July 2, 2017**
 
 # Code Reuse - Space Invaders
 
@@ -25,6 +25,7 @@ java -jar space-invaders.jar
 
 **Specifically**:
 
+* Screen size is 800 x 600
 * There is a player controlled space-ship that moves left and right at the bottom of the screen.
 * Above the space-ship, there are "shields" that are slowly destroyed when they are shot.
 * Above the shields, there are aliens.
@@ -51,7 +52,7 @@ java -jar space-invaders.jar
    * Highscore tracking should also work just like the last Arkanoid version we implemented.
 
 
-## Hints
+## Notes
 
 * You can re-use many of the classes you wrote for the Arkanoid game, without changing their code.
 
@@ -88,4 +89,3 @@ java -jar space-invaders.jar
 ```
 
 Like in the previous assignment, it is OK to have the `hashCode` checkstyle error.
--->
